@@ -7,7 +7,7 @@ on:
 jobs:
   deploy_to_caprover:
     name: Push Docker image to DockerHub and GitHub Container Registry. Deploy image to Caprover.
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, omen]
     permissions:
       packages: write
       contents: read
